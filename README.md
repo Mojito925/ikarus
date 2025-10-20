@@ -2,7 +2,7 @@
 
 This project is a fully functional dynamic UI editor built in React. It features a live-preview of a UI component and a detailed editor panel that allows for real-time customization of its style, content, and layout.
 
-**Live Demo:** [**https://ikarus-dynamic-editor.vercel.app/**]
+**Live Demo:** [**https://ikarus2222.vercel.app/**]
 
 ---
 
